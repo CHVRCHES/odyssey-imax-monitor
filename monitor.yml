@@ -35,8 +35,8 @@ jobs:
           CINEMA_ID: "37534"
           CITY_ID: "10"
           CINEMA_NAME: "MOViE MOViE影城（前滩太古里店）"
-          TARGET_MOVIE: "奥德赛"
-          TARGET_MOVIE_ALIASES: "奥德赛,The Odyssey"
+          TARGET_MOVIE: "复仇者联盟5"
+          TARGET_MOVIE_ALIASES: "复仇者联盟5,Avengers Doomsday "
           TARGET_FORMAT_KEYWORD: "IMAX"
           TIMEZONE: "Asia/Shanghai"
           MAOYAN_COOKIE: ${{ secrets.MAOYAN_COOKIE }}
