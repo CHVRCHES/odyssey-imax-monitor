@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_successful_check_at": "2026-08-20T00:02:07+08:00",
-  "last_visible_count": 25,
+  "last_successful_check_at": "2026-12-28T22:02:38+08:00",
+  "last_visible_count": 8,
   "seen": {
     "2026-08-18|09:45|imax 激光厅|imax2d": {
       "first_seen_at": "2026-08-18T00:29:00+08:00",
@@ -421,6 +421,102 @@
       "source": "maoyan-mobile-json",
       "source_id": "202608240005147",
       "start_time": "22:55",
+      "version": "IMAX2D"
+    },
+    "2026-12-29|13:10|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-28T22:02:38+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "复仇者联盟5",
+      "notified_at": "2026-12-28T22:02:43+08:00",
+      "show_date": "2026-12-29",
+      "source": "maoyan-mobile-json",
+      "source_id": "202612290061754",
+      "start_time": "13:10",
+      "version": "IMAX2D"
+    },
+    "2026-12-29|16:10|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-28T22:02:38+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "复仇者联盟5",
+      "notified_at": "2026-12-28T22:02:43+08:00",
+      "show_date": "2026-12-29",
+      "source": "maoyan-mobile-json",
+      "source_id": "202612290061759",
+      "start_time": "16:10",
+      "version": "IMAX2D"
+    },
+    "2026-12-29|19:10|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-28T22:02:38+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "复仇者联盟5",
+      "notified_at": "2026-12-28T22:02:43+08:00",
+      "show_date": "2026-12-29",
+      "source": "maoyan-mobile-json",
+      "source_id": "202612290061755",
+      "start_time": "19:10",
+      "version": "IMAX2D"
+    },
+    "2026-12-29|22:10|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-28T22:02:38+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "复仇者联盟5",
+      "notified_at": "2026-12-28T22:02:43+08:00",
+      "show_date": "2026-12-29",
+      "source": "maoyan-mobile-json",
+      "source_id": "202612290061756",
+      "start_time": "22:10",
+      "version": "IMAX2D"
+    },
+    "2026-12-30|13:00|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-28T22:02:38+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "复仇者联盟5",
+      "notified_at": "2026-12-28T22:02:43+08:00",
+      "show_date": "2026-12-30",
+      "source": "maoyan-mobile-json",
+      "source_id": "202612300049188",
+      "start_time": "13:00",
+      "version": "IMAX2D"
+    },
+    "2026-12-30|16:00|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-28T22:02:38+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "复仇者联盟5",
+      "notified_at": "2026-12-28T22:02:43+08:00",
+      "show_date": "2026-12-30",
+      "source": "maoyan-mobile-json",
+      "source_id": "202612300049187",
+      "start_time": "16:00",
+      "version": "IMAX2D"
+    },
+    "2026-12-30|19:00|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-28T22:02:38+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "复仇者联盟5",
+      "notified_at": "2026-12-28T22:02:43+08:00",
+      "show_date": "2026-12-30",
+      "source": "maoyan-mobile-json",
+      "source_id": "202612300049185",
+      "start_time": "19:00",
+      "version": "IMAX2D"
+    },
+    "2026-12-30|22:00|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-28T22:02:38+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "复仇者联盟5",
+      "notified_at": "2026-12-28T22:02:43+08:00",
+      "show_date": "2026-12-30",
+      "source": "maoyan-mobile-json",
+      "source_id": "202612300049186",
+      "start_time": "22:00",
       "version": "IMAX2D"
     }
   },
