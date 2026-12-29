@@ -31,9 +31,9 @@ jobs:
 
       - name: Check Maoyan and notify
         env:
-          CINEMA_ID: "37534"
+          CINEMA_ID: "25428"
           CITY_ID: "10"
-          CINEMA_NAME: "MOViE MOViE影城（前滩太古里店）"
+          CINEMA_NAME: "寰映影城（大融城激光IMAX店）"
           TARGET_MOVIE: "沙丘3"
           TARGET_MOVIE_ALIASES: "沙丘3,Dune Part Three"
           TARGET_FORMAT_KEYWORD: "IMAX"
