@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_successful_check_at": "2026-12-28T22:02:38+08:00",
-  "last_visible_count": 8,
+  "last_successful_check_at": "2026-12-29T20:49:58+08:00",
+  "last_visible_count": 1,
   "seen": {
     "2026-08-18|09:45|imax 激光厅|imax2d": {
       "first_seen_at": "2026-08-18T00:29:00+08:00",
@@ -517,6 +517,18 @@
       "source": "maoyan-mobile-json",
       "source_id": "202612300049186",
       "start_time": "22:00",
+      "version": "IMAX2D"
+    },
+    "2026-12-31|21:29|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-29T20:49:58+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-29T20:50:04+08:00",
+      "show_date": "2026-12-31",
+      "source": "maoyan-mobile-json",
+      "source_id": "202612310034328",
+      "start_time": "21:29",
       "version": "IMAX2D"
     }
   },
