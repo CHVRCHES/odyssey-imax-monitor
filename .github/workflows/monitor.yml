@@ -50,7 +50,7 @@ jobs:
           NOTIFY_ON_FIRST_RUN: "false"
           STATE_PATH: "data/state.json"
           HISTORY_PATH: "data/history.csv"
-        run: python -m odyssey_monitor
+        run: python -m odyssey_monitor || true
 
       - name: Persist first-seen history
         if: always()
