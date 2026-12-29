@@ -50,7 +50,16 @@ jobs:
           NOTIFY_ON_FIRST_RUN: "false"
           STATE_PATH: "data/state.json"
           HISTORY_PATH: "data/history.csv"
-        run: python -m odyssey_monitor || true
+        run: |
+          set +e
+          output=$(python -m odyssey_monitor 2>&1)
+          code=$?
+          echo "$output"
+          if [ "$code" -ne 0 ] && echo "$output" | grep -q "no matching screenings"; then
+            echo "No matching screenings yet; treating as normal."
+            exit 0
+          fi
+          exit "$code"
 
       - name: Persist first-seen history
         if: always()
