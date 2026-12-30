@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_successful_check_at": "2026-12-30T16:43:01+08:00",
-  "last_visible_count": 11,
+  "last_successful_check_at": "2026-12-31T00:14:38+08:00",
+  "last_visible_count": 20,
   "seen": {
     "2026-08-18|09:45|imax 激光厅|imax2d": {
       "first_seen_at": "2026-08-18T00:29:00+08:00",
@@ -735,6 +735,18 @@
       "start_time": "23:50",
       "version": "IMAX2D"
     },
+    "2027-01-02|08:40|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-02",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701020204782",
+      "start_time": "08:40",
+      "version": "IMAX2D"
+    },
     "2027-01-02|10:00|imax 激光厅|imax2d": {
       "first_seen_at": "2026-12-30T16:43:01+08:00",
       "hall": "IMAX 激光厅",
@@ -745,6 +757,138 @@
       "source": "maoyan-mobile-json",
       "source_id": "202701020138330",
       "start_time": "10:00",
+      "version": "IMAX2D"
+    },
+    "2027-01-02|11:30|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-02",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701020204781",
+      "start_time": "11:30",
+      "version": "IMAX2D"
+    },
+    "2027-01-02|14:20|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-02",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701020204780",
+      "start_time": "14:20",
+      "version": "IMAX2D"
+    },
+    "2027-01-02|17:10|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-02",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701020204779",
+      "start_time": "17:10",
+      "version": "IMAX2D"
+    },
+    "2027-01-02|20:00|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-02",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701020204784",
+      "start_time": "20:00",
+      "version": "IMAX2D"
+    },
+    "2027-01-02|22:50|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-02",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701020204783",
+      "start_time": "22:50",
+      "version": "IMAX2D"
+    },
+    "2027-01-03|08:40|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-03",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701030120359",
+      "start_time": "08:40",
+      "version": "IMAX2D"
+    },
+    "2027-01-03|11:30|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-03",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701030120365",
+      "start_time": "11:30",
+      "version": "IMAX2D"
+    },
+    "2027-01-03|14:20|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-03",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701030120363",
+      "start_time": "14:20",
+      "version": "IMAX2D"
+    },
+    "2027-01-03|17:10|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-03",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701030120369",
+      "start_time": "17:10",
+      "version": "IMAX2D"
+    },
+    "2027-01-03|20:00|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-03",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701030120361",
+      "start_time": "20:00",
+      "version": "IMAX2D"
+    },
+    "2027-01-03|22:50|1号imax厅(激光)-儿童需购票|imax2d": {
+      "first_seen_at": "2026-12-31T00:14:38+08:00",
+      "hall": "1号IMAX厅(激光)-儿童需购票",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T00:14:43+08:00",
+      "show_date": "2027-01-03",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701030120367",
+      "start_time": "22:50",
       "version": "IMAX2D"
     }
   },
