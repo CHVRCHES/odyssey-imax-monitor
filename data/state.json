@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_successful_check_at": "2026-12-31T17:46:58+08:00",
-  "last_visible_count": 18,
+  "last_successful_check_at": "2026-12-31T18:36:11+08:00",
+  "last_visible_count": 22,
   "seen": {
     "2026-08-18|09:45|imax 激光厅|imax2d": {
       "first_seen_at": "2026-08-18T00:29:00+08:00",
@@ -997,6 +997,66 @@
       "source": "maoyan-mobile-json",
       "source_id": "202701030120367",
       "start_time": "22:50",
+      "version": "IMAX2D"
+    },
+    "2027-01-04|10:00|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-31T18:36:11+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T18:36:16+08:00",
+      "show_date": "2027-01-04",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701040018825",
+      "start_time": "10:00",
+      "version": "IMAX2D"
+    },
+    "2027-01-04|13:00|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-31T18:36:11+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T18:36:16+08:00",
+      "show_date": "2027-01-04",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701040018826",
+      "start_time": "13:00",
+      "version": "IMAX2D"
+    },
+    "2027-01-04|16:00|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-31T18:36:11+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T18:36:16+08:00",
+      "show_date": "2027-01-04",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701040018829",
+      "start_time": "16:00",
+      "version": "IMAX2D"
+    },
+    "2027-01-04|19:00|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-31T18:36:11+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T18:36:16+08:00",
+      "show_date": "2027-01-04",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701040018827",
+      "start_time": "19:00",
+      "version": "IMAX2D"
+    },
+    "2027-01-04|22:00|imax 激光厅|imax2d": {
+      "first_seen_at": "2026-12-31T18:36:11+08:00",
+      "hall": "IMAX 激光厅",
+      "language": "英语",
+      "movie": "沙丘3",
+      "notified_at": "2026-12-31T18:36:16+08:00",
+      "show_date": "2027-01-04",
+      "source": "maoyan-mobile-json",
+      "source_id": "202701040018831",
+      "start_time": "22:00",
       "version": "IMAX2D"
     }
   },
